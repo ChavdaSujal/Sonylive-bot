@@ -1168,8 +1168,6 @@ async def main():
         await app.stop()
 
 
-if __name__ == "__main__":
-    asyncio.get_event_loop().run_until_complete(main())
 
 
 # ============ AUTO-QUALITY COLORED BUTTONS ============
@@ -1315,4 +1313,9 @@ async def handle_autoquality_upscale(client: Client, query: CallbackQuery):
         
     except Exception as e:
         await query.answer(f"Error: {e}", show_alert=True)
+
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
 
